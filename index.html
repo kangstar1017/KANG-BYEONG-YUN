@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06251a">
+  <title>DIAMOND | KBO HUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="brand">◆ DIAMOND</p>
+    <h1>KBO <em>HUB</em></h1>
+    <p class="intro">구단 로고를 누르고, 선수 이름을 눌러 보세요.</p>
+    <dl class="score">
+      <div><dt>구단</dt><dd>10</dd></div>
+      <div><dt>선수</dt><dd id="playerTotal">250</dd></div>
+      <div><dt>시즌 준비</dt><dd>2027</dd></div>
+    </dl>
+  </header>
+
+  <main>
+    <nav id="teamList" class="teams" aria-label="구단 선택"></nav>
+
+    <p id="welcome" class="welcome">⚾ 위에서 응원하는 구단을 골라 주세요.</p>
+
+    <section id="roster" class="roster" hidden>
+      <div class="list-side">
+        <h2 id="teamTitle"></h2>
+        <p id="teamNote" class="note"></p>
+        <div class="tools">
+          <div id="filters" class="filters"></div>
+          <input id="search" type="search" placeholder="선수 이름 찾기" aria-label="선수 이름 찾기">
+        </div>
+        <div id="playerList"></div>
+      </div>
+
+      <aside id="profile" class="profile" aria-live="polite">
+        <article id="card" class="card">
+          <p id="pTeam" class="card-team"></p>
+          <h2 id="pName"></h2>
+          <p class="chips"><span id="pPosition"></span><span id="pHand"></span></p>
+          <svg class="field" viewBox="0 0 200 190" role="img" aria-label="수비 위치">
+            <path class="grass" d="M100 180 L8 88 Q100 -48 192 88 Z"/>
+            <path class="dirt" d="M100 180 L48 128 Q52 76 100 76 Q148 76 152 128 Z"/>
+            <path class="line" d="M100 168 L142 126 L100 84 L58 126 Z"/>
+            <g id="pSpots" class="spots"></g>
+          </svg>
+          <ul id="pTraits" class="traits"></ul>
+        </article>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p>2026년 12월 30일 기준으로 정리한 팬 가이드입니다. 구단 공식 1군 명단이 아니며, 선수 설명은 간단한 소개입니다.</p>
+    <p>DIAMOND · MADE FOR BASEBALL FANS</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
